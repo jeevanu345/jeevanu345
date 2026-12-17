@@ -15,18 +15,6 @@ Software engineer focused on artificial intelligence, distributed systems, devel
 
 ---
 
-## Featured project · [SWE-RL Console](https://github.com/jeevanu345/Code-Repair-Agent-with-Execution-Grounded-RL-on-SWE-Bench)
-
-I built a local research console to study how coding agents repair real bugs from SWE-bench. Each attempt starts from the issue’s base commit in Docker. The agent edits the code, then a separate grading step checks the fix and looks for regressions.
-
-[![SWE-RL Console showing SWE-bench evaluation settings and official harness controls](https://raw.githubusercontent.com/jeevanu345/Code-Repair-Agent-with-Execution-Grounded-RL-on-SWE-Bench/main/swe-rl-agent/docs/screenshots/benchmarks.png)](https://github.com/jeevanu345/Code-Repair-Agent-with-Execution-Grounded-RL-on-SWE-Bench#ui-tour)
-
-The console lets researchers inspect patches alongside tool calls and test logs, compare strategies on the same issues, and review examples for model training.
-
-[Explore the code](https://github.com/jeevanu345/Code-Repair-Agent-with-Execution-Grounded-RL-on-SWE-Bench) · [Tour the console](https://github.com/jeevanu345/Code-Repair-Agent-with-Execution-Grounded-RL-on-SWE-Bench#ui-tour) · [How grading works](https://github.com/jeevanu345/Code-Repair-Agent-with-Execution-Grounded-RL-on-SWE-Bench#how-a-repair-works)
-
----
-
 ## Engineering
 
 My work and interests span:
